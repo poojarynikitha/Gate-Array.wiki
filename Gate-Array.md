@@ -67,6 +67,22 @@
   and all the signal lines will be running vertically,they will be interconnected later on using some space which are available within the rows those are 
   called channels.
 
+## Floorplan for Standard Cell	Design
+* Inside the I/O frame which  is reserved for I/O	cells, the chip area contains rows	or	columns  of standard cells. 
+	  *Between  cell rows are channels for routing.
+	  *Over-the-cell routing is also possible.
+	 * The	physical design and	layout	of logic cells ensure	that	
+	  *When placed into	rows, their heights match.
+	  *Neighboring cells	can about side-by-side, which provides natural	connections	for power and ground lines	in each row.
+
+## Standard Cell Layout 
+
+![image](https://user-images.githubusercontent.com/126642704/237000808-eecf32dd-1747-46d9-a9d8-e61ec9e29f7f.png)
+
+ 
+
+
+
 
 
 

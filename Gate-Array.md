@@ -4,10 +4,12 @@
  * FPGA chip	is done with user programming,
  * Gate	array is done	with metal mask design and processing. 
 
-* **Gate	array implementation requires a two-step	manufacturing  process:**
-* a) The	first phase, which is	based	on generic (standard) masks, results in an  array	of uncommitted transistors  on each GA	chip.
-* b) These uncommitted chips can	be customized later,	which	is completed  by	defining the metal interconnects between the transistors 
-     of  the array.
+* **Gate array implementation requires a two-step	manufacturing  process:**
+
+        * a) The	first phase, which is	based	on generic (standard) masks, results in an  array	of uncommitted transistors  on each GA	 
+          chip.
+        * b) These uncommitted chips can	be customized later,	which	is completed  by	defining the metal interconnects between the 
+          transistors of  the array.
 
 ![image](https://user-images.githubusercontent.com/126642704/236994527-673b9fac-6593-400c-9c64-6867438bc45d.png)
 
@@ -25,7 +27,7 @@
 *The used chip area divided by the total chip area.	
 * Chip	 speed is also higher.
 	
-  *More customized design	can be	achieved with metal mask designs.		
+    * More customized design	can be	achieved with metal mask designs.		
  * Typical gate array	chips can implement millions of logic gates.
 
 <img src="https://user-images.githubusercontent.com/126642704/236996615-dee48b81-80e1-48f2-8ed1-d58e01ffa15e.png" height="400" width="400">
@@ -36,17 +38,16 @@
 * Requires developing full custom  mask	set
 * **Basic idea:**
 
- *Commonly used logic cells are developed, and stored in a standard cell library.
+     * Commonly used logic cells are developed, and stored in a standard cell library.
 
- *Typical library may contain a few hundred cells(Inverters,NAND gates, NOR gates,	AOI gates, OAI gates,2-to-1	MUX, D-latches,flip flops,etc.).
+     * Typical library may contain a few hundred cells(Inverters,NAND gates, NOR gates,	AOI gates, OAI gates,2-to-1	MUX, D-latches,flip flops,etc.).
 
 ## Characteristic of the	Cells
 * Each	cell is designed with a fixed height.
- *To enable automated placement of the cells, and routing of inter-cell connections. 
-
-  *A number of cells	can be abutted side-by-side to form rows.
+    * To enable automated placement of the cells, and routing of inter-cell connections. 
+    * A number of cells	can be abutted side-by-side to form rows.
 * The power and ground rails typically run parallel to upper and lower boundaries	of	cell.
-  *Neighboring cells	share	a common power and ground bus.
+    * Neighboring cells	share	a common power and ground bus.
 * The input and output pins	are located on the upper and lower boundaries of the cell. 
 
 ## Standard Cell	 Example
@@ -69,11 +70,11 @@
 
 ## Floorplan for Standard Cell	Design
 * Inside the I/O frame which  is reserved for I/O	cells, the chip area contains rows	or	columns  of standard cells. 
-	  *Between  cell rows are channels for routing.
-	  *Over-the-cell routing is also possible.
-	 * The	physical design and	layout	of logic cells ensure	that	
-	  *When placed into	rows, their heights match.
-	  *Neighboring cells	can about side-by-side, which provides natural	connections	for power and ground lines	in each row.
+    * Between  cell rows are channels for routing.
+    * Over-the-cell routing is also possible.
+* The	physical design and	layout	of logic cells ensure	that	
+    * When placed into	rows, their heights match.
+    * Neighboring cells	can about side-by-side, which provides natural	connections	for power and ground lines	in each row.
 
 ## Standard Cell Layout 
 
@@ -105,13 +106,14 @@
  *Standard cells, data-path	cells and PLAs.
 
 * In real full-custom	layout	in which the geometry, orientation	 and placement of every	transistor is done individually by the  designer.	
-  *Design productivity is usually very low	(typically 10 to 20 transistors  per day, per	designer).
-  * In digital CMOS VLSI, full-custom design is rarely used due	to  the	high labor cost.	  – Exceptions	to this	include the design of high-volume	 
-    products such as  memory	chips,	high-performance microprocessors and FPGA masters. 
+  * Design productivity is usually very low	(typically 10 to 20 transistors  per day, per	designer).
+  * In digital CMOS VLSI, full-custom design is rarely used due	to  the	high labour cost.
+  * Exceptions	to this	include the design of high-volume	 products such as  memory	chips,	high-performance microprocessors and FPGA 
+            masters. 
 
 ## Comparison Among Various Design  Styles
 
-<img src="https://user-images.githubusercontent.com/126642704/237002101-39e911b9-3b16-4db1-ad40-6b2bcf56facf.png" height="500" width="500"
+<img src="https://user-images.githubusercontent.com/126642704/237002101-39e911b9-3b16-4db1-ad40-6b2bcf56facf.png" height="500" width="500">
 
 	 
 

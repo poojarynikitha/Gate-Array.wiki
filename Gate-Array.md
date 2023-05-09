@@ -57,6 +57,19 @@
 
 ![image](https://user-images.githubusercontent.com/126642704/236999181-457cf6d6-6936-4871-89fc-5b1589f4a1f2.png)
 
+* All cells should have same height
+* **a**  and **b** are the 2 input and **f** is the output.
+* Inputs **a** , **b** are available vertically and output of the **1st** gate feeds the output of the **2nd** inverter
+* Here the two cells are touching each other so vdd is running on top and ground is running on bottom.
+* When they are brought together and touch each other this vdd and ground lines become continuous.
+* In this all the cells have to be of the same height because there are the same height you can put the cells side by side within a row and then any 
+  number of cells which can fit in a row you can put them side by side just touching each other so the vdd will be on top and ground will be on bottom 
+  and all the signal lines will be running vertically,they will be interconnected later on using some space which are available within the rows those are 
+  called channels.
+
+
+
+
 
 
 

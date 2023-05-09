@@ -30,6 +30,30 @@
 
 <img src="https://user-images.githubusercontent.com/126642704/236996615-dee48b81-80e1-48f2-8ed1-d58e01ffa15e.png" height="400" width="400">
 
+## Standard Cell Based Design
+* **One	of the	most prevalent design styles**.
+ * Also called semi-custom	design	style.
+* Requires developing full custom  mask	set
+* **Basic idea:**
+
+ *Commonly used logic cells are developed, and stored in a standard cell library.
+
+ *Typical library may contain a few hundred cells(Inverters,NAND gates, NOR gates,	AOI gates, OAI gates,2-to-1	MUX, D-latches,flip flops,etc.).
+
+## Characteristic of the	Cells
+* Each	cell is designed with a fixed height.
+ *To enable automated placement of the cells, and routing of inter-cell connections. 
+
+  *A number of cells	can be abutted side-by-side to form rows.
+* The power and ground rails typically run parallel to upper and lower boundaries	of	cell.
+  *Neighboring cells	share	a common power and ground bus.
+* The input and output pins	are located on the upper and lower boundaries of the cell.  
+
+ 
+
+
+
+
 
 
 

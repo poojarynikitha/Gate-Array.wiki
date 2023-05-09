@@ -6,10 +6,36 @@
 
 * **Gate	array implementation requires a two-step	manufacturing  process:**
 * a) The	first phase, which is	based	on generic (standard) masks, results in an  array	of uncommitted transistors  on each GA	chip.
-* b) These uncommitted chips can	be customized later,	which	is completed  by	defining the metal interconnects between the transistors of 
-     the array.
+* b) These uncommitted chips can	be customized later,	which	is completed  by	defining the metal interconnects between the transistors 
+     of  the array.
 
 ![image](https://user-images.githubusercontent.com/126642704/236994527-673b9fac-6593-400c-9c64-6867438bc45d.png)
+
+ 
+* **In 1st step we are simply creating the large number of transistors using standard masks**
+ * so we get a number of silicon wafers where the same large array of  transistors are fabricated.
+* When we are fabricating something in a fab it will cost you money so when you fabricating in millions your total cost will be distributed or divided 
+  among the number of items you are manufacturing so manufacturing this base so efforts in large numbers the total cost of the 1st step is getting 
+  distributed among all these designs so per design cost of the step 1 becomes very less.
+
+* **2nd step** is the actual customization where you complete the metal interconnections so the transistors which are fabricated you interconnect them in someway right so after this you get your final design.
+
+## Features
+* The GA chip utilization factor is higher than that of FPGA.	 
+*The used chip area divided by the total chip area.	
+* Chip	 speed is also higher.
+	
+  *More customized design	can be	achieved with metal mask designs.		
+ * Typical gate array	chips can implement millions of logic gates.
+
+<img src="https://user-images.githubusercontent.com/126642704/236996615-dee48b81-80e1-48f2-8ed1-d58e01ffa15e.png" height="400" width="400">
+
+
+
+
+
+
+
 
 
  

@@ -47,7 +47,22 @@
   *A number of cells	can be abutted side-by-side to form rows.
 * The power and ground rails typically run parallel to upper and lower boundaries	of	cell.
   *Neighboring cells	share	a common power and ground bus.
-* The input and output pins	are located on the upper and lower boundaries of the cell.  
+* The input and output pins	are located on the upper and lower boundaries of the cell. 
+
+## Standard Cell	 Example
+* Made to stack side by side	
+ * Fixed height
+ * Width can vary	
+ * Can	abut at VDD	and	GND
+
+![image](https://user-images.githubusercontent.com/126642704/236999181-457cf6d6-6936-4871-89fc-5b1589f4a1f2.png)
+
+
+
+
+
+
+ 
 
  
 

@@ -79,6 +79,49 @@
 
 ![image](https://user-images.githubusercontent.com/126642704/237000808-eecf32dd-1747-46d9-a9d8-e61ec9e29f7f.png)
 
+* This is the standard cell layout which shows 3 rows in which different cells and some of the interconnections are shown.
+* Space between the rows is called channel.
+* Through cells are the simple connection path from the top to bottom.
+* Power supply and ground lines can be fed from two sides.
+
+
+## Summary of Standard Cell
+* We assume that cells are already available to us .
+* Their layouts are available.
+* Their geometries are very well defined, their heights are the same, the relative vertical positions of the vdd and ground lines are the same.
+* So we can simply put the cells side by side .
+
+## Full Custom Design
+* Standard-cells based design is often called semi custom design.
+  *The	cells are pre-designed for general use.	
+ * In the full custom design,	the ensure mask design is done a new without use of any	library.		
+  *The	development	cost of such a design style	is prohibitively high.
+  *The	concept of design reuse is	becoming popular to reduce the design cycle time	and cost. 
+
+* The most rigorous	full custom design can be the design of a	 memory cell.
+ *Static or dynamic.	
+ *Since the same layout design is	replicated, there would not	be any	 alternative to 	high density memory chip design.
+ * For	logic chip design, a good compromise can be achieved by combining	different	design	styles	on	the	same	chip.	 
+ *Standard cells, data-path	cells and PLAs.
+
+* In real full-custom	layout	in which the geometry, orientation	 and placement of every	transistor is done individually by the  designer.	
+  *Design productivity is usually very low	(typically 10 to 20 transistors  per day, per	designer).
+  * In digital CMOS VLSI, full-custom design is rarely used due	to  the	high labor cost.	  – Exceptions	to this	include the design of high-volume	 
+    products such as  memory	chips,	high-performance microprocessors and FPGA masters. 
+
+## Comparison Among Various Design  Styles
+
+<img src="https://user-images.githubusercontent.com/126642704/237002101-39e911b9-3b16-4db1-ad40-6b2bcf56facf.png" height="500" width="500"
+
+	 
+
+
+
+
+
+
+
+
  
 
 

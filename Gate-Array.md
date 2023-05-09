@@ -94,16 +94,16 @@
 
 ## Full Custom Design
 * Standard-cells based design is often called semi custom design.
-  *The	cells are pre-designed for general use.	
+      * The cells are pre-designed for general use.	
  * In the full custom design,	the ensure mask design is done a new without use of any	library.		
-  *The	development	cost of such a design style	is prohibitively high.
-  *The	concept of design reuse is	becoming popular to reduce the design cycle time	and cost. 
+       * The development	cost of such a design style	is prohibitively high.
+        * The	concept of design reuse is	becoming popular to reduce the design cycle time	and cost. 
 
 * The most rigorous	full custom design can be the design of a	 memory cell.
- *Static or dynamic.	
- *Since the same layout design is	replicated, there would not	be any	 alternative to 	high density memory chip design.
+      * Static or dynamic.	
+      * Since the same layout design is	replicated, there would not	be any	 alternative to 	high density memory chip design.
  * For	logic chip design, a good compromise can be achieved by combining	different	design	styles	on	the	same	chip.	 
- *Standard cells, data-path	cells and PLAs.
+      * Standard cells, data-path	cells and PLAs.
 
 * In real full-custom	layout	in which the geometry, orientation	 and placement of every	transistor is done individually by the  designer.	
   * Design productivity is usually very low	(typically 10 to 20 transistors  per day, per	designer).

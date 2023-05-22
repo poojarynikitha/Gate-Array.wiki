@@ -26,7 +26,7 @@
 
 ## Features
 * The GA chip utilization factor is higher than that of FPGA.	 
-*The used chip area divided by the total chip area.	
+* The used chip area divided by the total chip area.	
 * Chip	 speed is also higher.
 	
     * More customized design	can be	achieved with metal mask designs.		
